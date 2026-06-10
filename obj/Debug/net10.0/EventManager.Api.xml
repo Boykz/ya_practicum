@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EventManager.Api</name>
+    </assembly>
+    <members>
+        <member name="T:EventManager.Api.Dtos.CreateEventRequest">
+            <summary>
+            DTO для создания нового мероприятия.
+            </summary>
+        </member>
+        <member name="P:EventManager.Api.Dtos.CreateEventRequest.Title">
+            <summary>
+            Название мероприятия. Обязательное поле.
+            </summary>
+        </member>
+        <member name="P:EventManager.Api.Dtos.CreateEventRequest.Description">
+            <summary>
+            Описание мероприятия.
+            </summary>
+        </member>
+        <member name="P:EventManager.Api.Dtos.CreateEventRequest.StartAt">
+            <summary>
+            Дата и время начала мероприятия.
+            </summary>
+        </member>
+        <member name="P:EventManager.Api.Dtos.CreateEventRequest.EndAt">
+            <summary>
+            Дата и время окончания мероприятия.
+            </summary>
+        </member>
+        <member name="M:EventManager.Api.Dtos.CreateEventRequest.Validate(System.ComponentModel.DataAnnotations.ValidationContext)">
+            <summary>
+            Дополнительная проверка корректности данных.
+            Дата окончания должна быть позже даты начала.
+            </summary>
+        </member>
+        <member name="T:EventManager.Api.Dtos.UpdateEventRequest">
+            <summary>
+            DTO для обновление мероприятия.
+            </summary>
+        </member>
+        <member name="P:EventManager.Api.Dtos.UpdateEventRequest.Title">
+            <summary>
+            Название мероприятия. Обязательное поле.
+            </summary>
+        </member>
+        <member name="P:EventManager.Api.Dtos.UpdateEventRequest.Description">
+            <summary>
+            Описание мероприятия.
+            </summary>
+        </member>
+        <member name="P:EventManager.Api.Dtos.UpdateEventRequest.StartAt">
+            <summary>
+            Дата и время начала мероприятия.
+            </summary>
+        </member>
+        <member name="P:EventManager.Api.Dtos.UpdateEventRequest.EndAt">
+            <summary>
+            Дата и время окончания мероприятия.
+            </summary>
+        </member>
+        <member name="M:EventManager.Api.Dtos.UpdateEventRequest.Validate(System.ComponentModel.DataAnnotations.ValidationContext)">
+            <summary>
+            Дополнительная проверка корректности данных.
+            Дата окончания должна быть позже даты начала.
+            </summary>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>
